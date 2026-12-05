@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Client-Server Architecture</title>
+</head>
+<body>
+  <h1>Client-Server Architecture</h1>
+  <ol>
+    <li>The browser sends an HTTP request to a server.</li>
+    <li>The server processes the request.</li>
+    <li>The server returns a response with a status, headers, and content.</li>
+    <li>The browser displays the response as a webpage.</li>
+  </ol>
+  <h2>Example request</h2>
+  <pre><code>GET / HTTP/1.1
+Host: example.com
+Accept: text/html</code></pre>
+  <h2>Example response</h2>
+  <pre><code>HTTP/1.1 200 OK
+Content-Type: text/html</code></pre>
+  <p>To inspect requests, press F12, open the Network tab, and reload this page.</p>
+</body>
+</html>
